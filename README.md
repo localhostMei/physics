@@ -1,2 +1,2 @@
-# physics
-My physics notes in .rtf format.
+**Physics**  
+My physics notes in .rtf format.  
